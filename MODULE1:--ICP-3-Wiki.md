@@ -246,6 +246,7 @@ Two matrices of the order M*N and N*P are multiplied and a matrix of order M*P i
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP3/Documentation/icp3screenshot2.PNG)
 
+
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP3/Documentation/icp3screenshot3.PNG)
 
     
@@ -253,7 +254,8 @@ Two matrices of the order M*N and N*P are multiplied and a matrix of order M*P i
 
 The process is complicated in eclipse and easier in the other IDEs. Takes time if there are errors.
 
-     **References:**
+     
+  **References:**
 
 http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/CommandsManual.html
 

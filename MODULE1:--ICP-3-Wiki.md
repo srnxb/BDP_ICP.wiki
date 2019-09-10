@@ -246,6 +246,22 @@ Two matrices of the order M*N and N*P are multiplied and a matrix of order M*P i
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP3/Documentation/icp3screenshot2.PNG)
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP3/Documentation/icp3screenshot3.PNG)
+
+    **Limitations**
+
+The process is complicated in eclipse and easier in the other IDEs. Takes time if there are errors.
+
+     **References:**
+
+http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/CommandsManual.html
+
+https://hadoopi.wordpress.com/2013/05/25/setup-maven-project-for-hadoop-in-5mn/
+
+http://www.mathcs.emory.edu/~cheung/Courses/554/Syllabus/9-parallel/matrix-mult.html
+
+https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
+
 
 
 

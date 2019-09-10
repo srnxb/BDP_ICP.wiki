@@ -240,7 +240,8 @@ Two matrices of the order M*N and N*P are multiplied and a matrix of order M*P i
 4. Two input files are created with two different matrices and Hadoop commands are executed 
 5. The Resultant matrix is obtained.
 
-   **Output**
+    **Output**
+
 
 
  

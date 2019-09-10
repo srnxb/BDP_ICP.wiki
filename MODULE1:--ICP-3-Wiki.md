@@ -242,6 +242,10 @@ Two matrices of the order M*N and N*P are multiplied and a matrix of order M*P i
 
     **Output**
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP3/Documentation/Icp3screenshot1.PNG)
+
+
+
 
 
  

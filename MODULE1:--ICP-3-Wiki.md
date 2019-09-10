@@ -248,7 +248,8 @@ Two matrices of the order M*N and N*P are multiplied and a matrix of order M*P i
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP3/Documentation/icp3screenshot3.PNG)
 
-    **Limitations**
+    
+  **Limitations**
 
 The process is complicated in eclipse and easier in the other IDEs. Takes time if there are errors.
 

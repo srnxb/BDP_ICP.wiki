@@ -71,6 +71,7 @@ select country,SUM(total) from olympic GROUP BY country;
 
 
 
+select country,SUM(gold) from olympic GROUP BY country;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)
 

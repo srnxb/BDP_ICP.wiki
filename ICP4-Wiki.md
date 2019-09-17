@@ -97,7 +97,7 @@ select movie_id,title,genres from movies where genres like '%Action%' and genres
 
 select movie_id from ratings where rating=5.0;
 
-
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icpscreenshot11.PNG)
 
 
 
@@ -105,6 +105,8 @@ select movies.movie_id,avg(ratings.rating) avg_rating,movies.title from movies
 JOIN ratings ON(movies.movie_id = ratings.movie_id AND movies.genres like '%Action%')
 GROUP BY movies.movie_id, movies.title
 order by avg_rating desc limit 11;
+
+
 
 
 

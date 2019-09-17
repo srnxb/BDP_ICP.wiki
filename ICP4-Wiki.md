@@ -54,20 +54,23 @@ stored as textfile;
 
 load data local inpath '/home/cloudera/Documents/icp4/hive/olympic_data.csv' into table olympic;
 
-![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot5.PNG)
-
-
 select country,SUM(total) from olympic where sport = "Swimming" GROUP BY country;
 
-![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot6.PNG)
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot5.PNG)
 
 
 select year,SUM(total) from olympic where country = "India" GROUP BY year;
 
- ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot7.PNG)
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot6.PNG)
 
 
+ 
 select country,SUM(total) from olympic GROUP BY country;
+ 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot7.PNG)
+
+
+
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)
 

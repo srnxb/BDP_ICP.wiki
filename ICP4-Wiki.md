@@ -20,6 +20,7 @@ To perform queries on petrol data,olympics data and movies data.
 
 
 
+
 **commands and output results:**
 
 create table petrol (distributer_id STRING,distributer_name STRING,amt_IN STRING,amy_OUT STRING,vol_IN INT,vol_OUT INT,year INT)

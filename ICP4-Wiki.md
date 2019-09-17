@@ -52,6 +52,8 @@ row format delimited fields terminated by ‘\t’ lines terminated by '\n'
 
 stored as textfile;
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot5.PNG)
+
 
 
 

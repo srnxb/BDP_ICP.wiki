@@ -67,6 +67,11 @@ select year,SUM(total) from olympic where country = "India" GROUP BY year;
 https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot7.PNG
 
 
+select country,SUM(total) from olympic GROUP BY country;
+
+
+
+
 
 
 

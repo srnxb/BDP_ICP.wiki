@@ -81,6 +81,14 @@ select country,year,SUM(total) from olympic where sport = "Shooting" GROUP BY ye
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot9.PNG)
 
 
+create table movies (movie_id INT,title STRING,genres STRING)
+row format delimited fields terminated by ',' lines terminated by '\n'
+stored as textfile;
+load data local inpath '/home/cloudera/Downloads/movies.csv' into table movies;
+
+
+
+
 
 
 

@@ -76,6 +76,8 @@ select country,SUM(gold) from olympic GROUP BY country;
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)
 
 
+select country,year,SUM(total) from olympic where sport = "Shooting" GROUP BY year,country order by country;
+
 
 
 

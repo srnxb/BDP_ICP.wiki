@@ -28,7 +28,10 @@ load data local inpath '/home/cloudera/Documents/icp4/hive/petrol.txt' into tabl
 
 SELECT distributer_name,SUM(vol_OUT)  FROM  petrol GROUP  BY distributer_name;
 
+
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot1.PNG)
+
+
 
 
 

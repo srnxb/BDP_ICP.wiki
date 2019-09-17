@@ -1,4 +1,4 @@
-**Objective:**
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)**Objective:**
 
 To perform queries on petrol data,olympics data and movies data.
 
@@ -64,12 +64,12 @@ select country,SUM(total) from olympic where sport = "Swimming" GROUP BY country
 
 select year,SUM(total) from olympic where country = "India" GROUP BY year;
 
-https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot7.PNG
+ ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot7.PNG)
 
 
 select country,SUM(total) from olympic GROUP BY country;
 
-
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)
 
 
 

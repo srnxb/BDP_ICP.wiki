@@ -86,6 +86,8 @@ row format delimited fields terminated by ',' lines terminated by '\n'
 stored as textfile;
 load data local inpath '/home/cloudera/Downloads/movies.csv' into table movies;
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot10.PNG)
+
 
 
 

@@ -17,6 +17,12 @@ To perform queries on petrol data,olympics data and movies data.
 
 **commands and output results:**
 
+create table petrol (distributer_id STRING,distributer_name STRING,amt_IN STRING,amy_OUT STRING,vol_IN INT,vol_OUT INT,year INT)
+
+
+    > row format delimited fields terminated by ',' lines terminated by '\n'
+
+    > stored as textfile;
 
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot1.PNG)

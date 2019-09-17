@@ -105,6 +105,8 @@ JOIN ratings ON(movies.movie_id = ratings.movie_id AND movies.genres like '%Acti
 GROUP BY movies.movie_id, movies.title
 order by avg_rating desc limit 11;
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot13.PNG)
+
 
 
 

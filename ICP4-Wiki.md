@@ -1,4 +1,4 @@
-![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)**Objective:**
+**Objective:**
 
 To perform queries on petrol data,olympics data and movies data.
 

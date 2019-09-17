@@ -18,6 +18,8 @@ To perform queries on petrol data,olympics data and movies data.
 
 3.Write queries for the data and execute them on terminal.
 
+
+
 **commands and output results:**
 
 create table petrol (distributer_id STRING,distributer_name STRING,amt_IN STRING,amy_OUT STRING,vol_IN INT,vol_OUT INT,year INT)

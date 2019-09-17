@@ -23,18 +23,20 @@ To perform queries on petrol data,olympics data and movies data.
 
 **commands and output results:**
 
+
 create table petrol (distributer_id STRING,distributer_name STRING,amt_IN STRING,amy_OUT STRING,vol_IN INT,vol_OUT INT,year INT)
 
+> row format delimited fields terminated by ',' lines terminated by '\n'
 
-    > row format delimited fields terminated by ',' lines terminated by '\n'
-
-    > stored as textfile;
+> stored as textfile;
 
 load data local inpath '/home/cloudera/Documents/icp4/hive/petrol.txt' into table petrol;
+
 
 SELECT distributer_name,SUM(vol_OUT)  FROM  petrol GROUP  BY distributer_name;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot1.PNG)
+
 
 
 SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT desc limit 10;
@@ -42,14 +44,17 @@ SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT desc limit 10;
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot2.PNG)
 
 
+
 SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT asc limit 10;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot3.PNG)
 
 
+
 select distributer_id,distributer_name,year from petrol where (vol_IN - vol_OUT) > 400;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot4.PNG)
+
 
 
 create table olympic(athelete STRING,age INT,country STRING,year STRING,closing STRING,sport STRING,gold INT,silver INT,bronze INT,total INT) 
@@ -65,12 +70,14 @@ select country,SUM(total) from olympic where sport = "Swimming" GROUP BY country
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot5.PNG)
 
 
+
 select year,SUM(total) from olympic where country = "India" GROUP BY year;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot6.PNG)
 
 
  
+
 select country,SUM(total) from olympic GROUP BY country;
  
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot7.PNG)
@@ -80,6 +87,7 @@ select country,SUM(total) from olympic GROUP BY country;
 select country,SUM(gold) from olympic GROUP BY country;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot8.PNG)
+
 
 
 select country,year,SUM(total) from olympic where sport = "Shooting" GROUP BY year,country order by country;

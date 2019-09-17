@@ -41,6 +41,11 @@ SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT asc limit 10;
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot3.PNG)
 
 
+select distributer_id,distributer_name,year from petrol where (vol_IN - vol_OUT) > 50;
+
+
+
+
 
 
 

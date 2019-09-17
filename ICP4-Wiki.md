@@ -97,6 +97,8 @@ select movie_id,title,genres from movies where genres like '%Action%' and genres
 
 select movie_id from ratings where rating=5.0;
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot12.PNG)
+
 
 
 

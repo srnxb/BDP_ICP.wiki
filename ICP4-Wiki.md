@@ -95,6 +95,11 @@ select movie_id,title,genres from movies where genres like '%Action%' and genres
 
 
 
+select movie_id from ratings where rating=5.0;
+
+
+
+
 
 
 

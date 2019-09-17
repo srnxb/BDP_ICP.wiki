@@ -121,6 +121,8 @@ GROUP BY movies.movie_id, movies.title
 order by avg_rating desc limit 11;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icpscreenshot14.PNG)
+
+
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot15.PNG)
 
 

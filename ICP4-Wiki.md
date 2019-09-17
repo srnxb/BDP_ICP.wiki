@@ -2,10 +2,13 @@
 
 To perform queries on petrol data,olympics data and movies data.
 
+
 **Requirements:**
 
 1.Virtual Box
+
 2.Cloudera
+
 
 **Procedure:**
 

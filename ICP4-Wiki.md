@@ -46,6 +46,11 @@ select distributer_id,distributer_name,year from petrol where (vol_IN - vol_OUT)
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot4.PNG)
 
 
+create table olympic(athelete STRING,age INT,country STRING,year STRING,closing STRING,sport STRING,gold INT,silver INT,bronze INT,total INT) 
+
+row format delimited fields terminated by ‘\t’ lines terminated by '\n'
+
+stored as textfile;
 
 
 

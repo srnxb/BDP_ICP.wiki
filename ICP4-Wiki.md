@@ -61,6 +61,10 @@ select country,SUM(total) from olympic where sport = "Swimming" GROUP BY country
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot6.PNG)
 
+select year,SUM(total) from olympic where country = "India" GROUP BY year;
+
+
+
 
 
 

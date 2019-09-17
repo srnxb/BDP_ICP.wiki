@@ -52,7 +52,13 @@ row format delimited fields terminated by ‘\t’ lines terminated by '\n'
 
 stored as textfile;
 
+load data local inpath '/home/cloudera/Documents/icp4/hive/olympic_data.csv' into table olympic;
+
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot5.PNG)
+
+
+
+
 
 
 

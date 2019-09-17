@@ -89,6 +89,11 @@ load data local inpath '/home/cloudera/Downloads/movies.csv' into table movies;
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot10.PNG)
 
 
+select movie_id,title,genres from movies where genres like '%Action%' and genres like '%Drama%';
+
+
+
+
 
 
 

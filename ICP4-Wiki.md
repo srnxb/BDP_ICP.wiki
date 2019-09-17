@@ -24,8 +24,12 @@ create table petrol (distributer_id STRING,distributer_name STRING,amt_IN STRING
 
     > stored as textfile;
 
+load data local inpath '/home/cloudera/Documents/icp4/hive/petrol.txt' into table petrol;
+
+SELECT distributer_name,SUM(vol_OUT)  FROM  petrol GROUP  BY distributer_name;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot1.PNG)
+
 
 
 

@@ -17,6 +17,8 @@ To perform queries on petrol data,olympics data and movies data.
 
 **commands and output results:**
 
+
+
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot1.PNG)
 
 

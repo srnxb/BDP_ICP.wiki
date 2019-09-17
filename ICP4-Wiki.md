@@ -127,7 +127,7 @@ order by avg_rating desc limit 11;
 
 
 
-**References: **
+**References**
 
 A.Thusooet al. Hive: a warehousing solution over a map-reduce framework. Proceedings of VLDB09', 2009.
 

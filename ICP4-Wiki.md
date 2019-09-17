@@ -57,6 +57,11 @@ load data local inpath '/home/cloudera/Documents/icp4/hive/olympic_data.csv' int
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP4/documentation/icp4screenshot5.PNG)
 
 
+select country,SUM(total) from olympic where sport = "Swimming" GROUP BY country;
+
+
+
+
 
 
 

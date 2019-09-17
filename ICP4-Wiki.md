@@ -127,6 +127,18 @@ order by avg_rating desc limit 11;
 
 
 
+**References: **
+
+A.Thusooet al. Hive: a warehousing solution over a map-reduce framework. Proceedings of VLDB09', 2009.
+
+Hadoop 2009: http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
+
+Facebook Data Team: http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation
+
+Cloudera: http://www.cloudera.com/videos/introduction_to_hivehttps://acadgild.com/blog/hive-real-life-use-cases
+
+
+
 
 
 

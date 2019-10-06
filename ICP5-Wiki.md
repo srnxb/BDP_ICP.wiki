@@ -176,7 +176,7 @@ sqoop import --connect jdbc:mysql://localhost/db1 --username root --password clo
 
 hive> show tables;
 
-https://github.com/srnxb/BDP_ICP/blob/master/ICP5/documentation/Icp5screenshot31.PNG
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP5/documentation/Icp5screenshot31.PNG)
 
 hive> describe new_1;
 

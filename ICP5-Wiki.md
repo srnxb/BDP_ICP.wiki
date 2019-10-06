@@ -1,4 +1,4 @@
-**Problem Statement: **
+**Problem Statement:**
 
 1.Use Sqoop to import and export mySQL Tables to HDFS.
 
@@ -20,13 +20,13 @@
 
 6.Open the terminal and run the queries in terminal to import/export from sqoop to hadoop or viceversa
 
-Procedure to Perform Tasks: 
+**Procedure to Perform Tasks:** 
 
 Queries for each part
 
 **Task 1: **
 
-part 1
+**part 1**
 
 **a. sqoop import from mysql to hadoop**
 
@@ -122,7 +122,7 @@ mysql> create table student(id INT, name VARCHAR(100), fees INT, PRIMARY KEY(id)
 
 mysql> insert into student values(1, "nikita", 50000),(2,"sneha",60000);
 
-https://github.com/srnxb/BDP_ICP/blob/master/ICP5/documentation/Icp5screenshot19.PNG
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP5/documentation/Icp5screenshot19.PNG)
 
 mysql> select * from student;
 
@@ -198,7 +198,7 @@ hive>SELECT word, count(1) AS count FROM (SELECT explode(split(text, '\\s')) AS 
 
  hive> analyze table New_1 compute statistics;
 
-https://github.com/srnxb/BDP_ICP/blob/master/ICP5/documentation/Icp5screenshot36.PNG
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP5/documentation/Icp5screenshot36.PNG)
 
 **query for pattern **
 

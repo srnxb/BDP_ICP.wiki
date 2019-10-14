@@ -48,8 +48,27 @@ select employee_id,last_name,job_title,hire_date from employees;
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP7/Documentation/ICP7query1.PNG)
 
+select last_name,salary from employees where job_title = 'CLERK';
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP7/Documentation/ICP7query2.PNG)
 
+select last_name,job_title,salary from employees where hire_date = '2000-02-18';
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP7/Documentation/ICP7query3.PNG)
+
+select last_name, salary from employees;
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP7/Documentation/ICP7query4.PNG)
+
+select last_name,salary,manager_id from employees where salary = 45000;
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP7/Documentation/ICP7query5.PNG)
+
+**References:**
+
+Cassandra documentatation : http://cassandra.apache.org/doc/latest/ 
+
+https://docs.datastax.com/en/archived/cassandra/3.0/
 
 
 

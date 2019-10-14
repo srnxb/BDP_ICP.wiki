@@ -72,7 +72,7 @@ To display whether the book is not there in stock
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/ICP6/documentation/ICP6screenshot10.PNG)
 
-**References: **
+**References:**
 
 https://github.com/apache/lucene-solr/tree/master/solr/example
 

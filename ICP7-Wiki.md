@@ -13,13 +13,46 @@
 
 **Requirements**
 
-1.Install Ubuntu on virtual box
+1.Ubuntu 
 
-2.Install java jdk 1.8 version
+2.java jdk 1.8 version
 
-3.Install Python 2.7 version
+3.Python 2.7 version
 
-4.Install Cassandra
+4.Cassandra
 
-5.Open the cqshl and run the cql commands
+5.Virtual Box
+
+  **Procedure**
+
+1.Install ubuntu on virtual box.
+
+2.Install java jdk 1.8 version.
+
+3.Install python 2.7 version.
+
+4.Create keyspace on the terminal.
+
+5.Open the cqshl and run the cql commands.
+
+**Create Keyspace**
+
+1.create keyspace bigdata with replication={'class':'SimpleStrategy', 'replication_factor':1};
+
+2.create table and insert records into the table.
+
+
+**Task**
+
+select employee_id,last_name,job_title,hire_date from employees;
+
+
+
+
+
+
+
+
+
+
 

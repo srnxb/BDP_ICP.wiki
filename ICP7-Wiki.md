@@ -46,6 +46,8 @@
 
 select employee_id,last_name,job_title,hire_date from employees;
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/ICP7/Documentation/ICP7query1.PNG)
+
 
 
 

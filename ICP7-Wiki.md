@@ -1,0 +1,25 @@
+**Problem Statement**
+
+1.List the empID,ename,jobtitle,and hiredate of employee from the employee table.
+
+2.List the name,salary of the employees who are clerks.
+
+3.List the name,job,salary of every employee joined on ‘february18,2000’.
+
+4.List name and annual salary of all the employees.
+
+5.Display employees’ names, salary and manager values of those employees whose 
+  salary is 45000 from EMP table using SELECT statement.
+
+**Requirements**
+
+1.Install Ubuntu on virtual box
+
+2.Install java jdk 1.8 version
+
+3.Install Python 2.7 version
+
+4.Install Cassandra
+
+5.Open the cqshl and run the cql commands
+

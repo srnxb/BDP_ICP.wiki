@@ -31,3 +31,7 @@ Algorithm:
 algorithm applies transformations like flatmap and map to do the mapper part adding 1 against all the words, which then 
 
 uses transformation as reduceByKey to further reduce and do the count. Actions would be it saves files as text.
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP1/Documentation/images/out_wordcount_Screenshot1.png)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP1/Documentation/images/out_wordcount_Screenshot2.png)

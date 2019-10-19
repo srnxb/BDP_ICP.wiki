@@ -53,3 +53,11 @@ the usage of the list to club the values with same key and then sort them out be
 dependencies error.
 
 2.All the implementation for the ICPs are done reading the local file, not from HDFS.
+
+**Reference Links**
+
+https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
+
+https://www.quora.com/What-is-secondary-sort-in-Hadoop-and-how-does-it-work
+
+https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html

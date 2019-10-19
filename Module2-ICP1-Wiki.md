@@ -19,3 +19,15 @@ Intellij with Scala Plugin needs to be installed.
 sbt installation required.
 
 Spark shell needs to be installed.
+
+**Word Count**
+
+This problem is about dealing the word count from the values from the input text file and then writing it to the output 
+
+directory.
+
+Algorithm:
+
+algorithm applies transformations like flatmap and map to do the mapper part adding 1 against all the words, which then 
+
+uses transformation as reduceByKey to further reduce and do the count. Actions would be it saves files as text.

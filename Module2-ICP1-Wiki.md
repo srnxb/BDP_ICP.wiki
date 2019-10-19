@@ -28,7 +28,6 @@ directory.
 Algorithm:
 
 algorithm applies transformations like flatmap and map to do the mapper part adding 1 against all the words, which then 
-
 uses transformation as reduceByKey to further reduce and do the count. Actions would be it saves files as text.
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP1/Documentation/images/out_wordcount_Screenshot1.png)
@@ -40,7 +39,6 @@ uses transformation as reduceByKey to further reduce and do the count. Actions w
 Algorithm:
 
 algorithm reads the key values based values and then maps to the RDD using transformation logic map and then followed by
-
 the usage of the list to club the values with same key and then sort them out before writing to the final output.
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP1/Documentation/images/out_secondary_Screenshot1.png)
@@ -48,7 +46,6 @@ the usage of the list to club the values with same key and then sort them out be
 **Limitations**
 
 1.Scala and apache-sparkcore dependencies are tightly coupled, any miss in the version will result in downloading
-
 dependencies error.
 
 2.All the implementation for the ICPs are done reading the local file, not from HDFS.

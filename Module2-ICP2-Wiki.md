@@ -39,6 +39,12 @@ Hand coded algorithm was to do it different variants using functions likes sortw
 
 **Code**
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP2/Documentation/module2%20icp2screenshot1.PNG)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP2/Documentation/module2%20icp2output1.PNG)
+
+
+
 
 
 

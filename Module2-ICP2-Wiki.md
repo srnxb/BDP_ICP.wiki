@@ -54,13 +54,13 @@ Hand coded algorithm was to do it different variants using functions likes sortw
 
 **Task 2**
 
-Algorithm:
+**Algorithm:**
 
-Depth first Search:
+**Depth first Search:**
 
 Depth-first search (DFS) is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node (selecting some arbitrary node as the root node in the case of a graph) and explores as far as possible along each branch before backtracking
 
-Breadth-first search:
+**Breadth-first search:**
 
 Breadth-first search (BFS) is an algorithm for traversing or searching tree or graph data structures. It starts at the tree root (or some arbitrary node of a graph, sometimes referred to as a 'search key'[1]), and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
 
@@ -73,6 +73,20 @@ Breadth-first search (BFS) is an algorithm for traversing or searching tree or g
 **output**
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP2/Documentation/module2%20icp2task2output.PNG)
+
+**References:**
+
+https://spark.apache.org/docs/latest/rdd-programming-guide.html
+
+https://www.tutorialspoint.com/apache_spark/advanced_spark_programming.html
+
+https://www.datacamp.com/community/tutorials/apache-spark-pytho
+
+https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/
+
+Breadth First Search: http://www.theanalyticsuniverse.com/breadth-first-search-algorithm-bfs-in-apace-spark
+
+Merge Sort: https://www.geeksforgeeks.org/merge-sort/
 
 
 

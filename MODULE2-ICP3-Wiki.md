@@ -24,3 +24,27 @@ Intellij with scala, spark plugins
 **Task1**
 
 Load the file from the class path location. Load it using read CSV file from the inbuilt functions. then apply conditions likewise sql.
+
+
+1.Import the dataset and create data frames directly on import.
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP3/documentation/Module2%20icp3%20shot1.PNG)
+
+
+2.Save data to file.
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP3/documentation/module2%20icp3%20shot2.PNG)
+
+
+3.Check for Duplicate records in the dataset.
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP3/documentation/module2%20icp3%20shot3.PNG)
+
+4.Apply Union operation on the dataset and order the output by CountryName alphabetically.
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP3/documentation/module2%20icp3%20shot4.PNG)
+
+5.Use Groupby Query based ontreatment.
+
+
+

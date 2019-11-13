@@ -36,4 +36,10 @@ enter the text in the cmd prompt
 
 **CODE**
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP4/Documentation/module2%20icp4%20%20code3.PNG)
+
+**Input**
+
+" Input is given in the command prompt"
+
 

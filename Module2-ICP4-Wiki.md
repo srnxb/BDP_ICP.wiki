@@ -8,6 +8,8 @@ Spark Streaming using log file generator. Use the instructions in the slides
 
 Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 
+**TASK1**
+
 **Generating the streaming data from log files**
 
 **CODE**
@@ -23,4 +25,15 @@ Write a spark word count program of Spark Streaming received from a data server 
 **Output**
 
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-37-09.png)
+
+**TASK2**
+
+Generating the streaming data from the command prompt using TCP socket
+
+give command "nc " in prompt Then give nc -l -p 
+
+enter the text in the cmd prompt
+
+**CODE**
+
 

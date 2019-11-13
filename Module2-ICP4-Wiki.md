@@ -50,5 +50,11 @@ spark streaming displayed the Word count for the input given in command prompt
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP4/Documentation/module2%20icp4%20output3.PNG)
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP4/Documentation/module2%20icp4%20output4.PNG)
 
+**References**
+
+https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
+
+https://www.edureka.co/blog/spark-streaming/
 

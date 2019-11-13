@@ -42,4 +42,11 @@ enter the text in the cmd prompt
 
 " Input is given in the command prompt"
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP4/Documentation/module2%20icp4%20output2.PNG)
+
+**Output**
+
+spark streaming displayed the Word count for the input given in command prompt
+
+
 

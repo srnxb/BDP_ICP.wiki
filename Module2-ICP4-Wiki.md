@@ -18,3 +18,9 @@ Write a spark word count program of Spark Streaming received from a data server 
 
 ![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP4/Documentation/module2%20icp4%20code2.PNG)
 
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP4/Documentation/module2%20icp4%20output1.PNG)
+
+**Output**
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-37-09.png)
+

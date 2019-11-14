@@ -39,3 +39,16 @@ than create graph out of the data frame created.
 
 **Task1**
 
+**CODE**
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP5/Documentation/module2%20icp5%20code1.PNG)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP5/Documentation/module2%20icp5%20code2.PNG)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP5/Documentation/module2%20icp5%20code3.PNG)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP5/Documentation/module2%20icp5%20code4.PNG)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP5/Documentation/module2%20icp5%20code5.PNG)
+
+![](https://github.com/srnxb/BDP_ICP/blob/master/Module2%20ICP5/Documentation/module2%20icp5%20code6.PNG)

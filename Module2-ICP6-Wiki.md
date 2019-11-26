@@ -46,11 +46,52 @@ iii.having sum of values between all nodes, we should be able to find out shorte
 
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-39-41.png)
 
-Apply Page Rank algorithm on the dataset.
-Algorithm:
-Initialize each page’s rank to 1.0.
-On each iteration, have page p send a contribution of rank(p)/numNeighbors(p) to its neighbors (the pages it has links to).
-Set each page’s rank to 0.15 + 0.85 * contributionsReceived. *The last two steps repeat for several iterations, during which the algorithm will con‐ verge to the correct PageRank value for each page. In practice, it’s typical to run about 10 iterations.
+4.Apply Page Rank algorithm on the dataset.
 
+Algorithm:
+
+i.Initialize each page’s rank to 1.0.
+
+ii.On each iteration, have page p send a contribution of rank(p)/numNeighbors(p) to its neighbors (the pages it has links to).
+
+iii.Set each page’s rank to 0.15 + 0.85 * contributionsReceived. *The last two steps repeat for several iterations, during which the algorithm will con‐ verge to the correct PageRank value for each page. In practice, it’s typical to run about 10 iterations.
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-40-18.png)
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-40-29.png)
+
+5.Save graphs generated to a file.
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-22.png)
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-36.png)
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-43.png)
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-48.png)
+
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-42-08.png)
+
+**Limitations**
+
+Faced Errors while trying filters on triangle count
+
+**References**
+
+•https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html#label-propagation
+
+•https://spark.apache.org/docs/latest/graphx-programming-guide.html
+
+•http://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Spark
+
+http://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Spark
+
+•https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/
+
+•https://www.edureka.co/blog/spark-graphx/
+
+•https://graphframes.github.io/user-guide.html
+
+•https://databricks.com/blog/2016/03/03/introducing-graphframes.html
 
 
